@@ -24,6 +24,22 @@ The project also includes a **Mobile Admin UI**, providing a mobile application-
 
 > **Note:** Log in using an Admin account before accessing the Mobile Admin UI. The mobile interface is web-based and does not require an APK.
 
+## 🔑 Test Credentials
+
+The application supports two user roles with separate access permissions.
+
+### 👨‍💼 Admin Account
+
+- **Email:** `admin@pos.com`
+- **Password:** `Admin@123`
+- **Access:** Admin Dashboard, Products, Staff, Suppliers, Transactions, Returns, Reports, and Mobile Admin UI.
+
+### 🧑‍💻 Staff Account
+
+- **Email:** `rahul.staff@example.com`
+- **Password:** `Staff@123`
+- **Access:** Staff Billing Portal, Product Search, Cart Management, Payment Processing, and Receipt Printing.
+
 ---
 
 ## ✨ Features
